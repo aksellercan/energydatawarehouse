@@ -1,0 +1,14 @@
+Location dimension and Facility dimension implements:
+    star schema
+
+location (top) -> city -> district -> state -> country
+
+facility and location key (top) -> facility name -> type -> source
+
+rest straight
+
+fact table(s)
+    disruptions
+    total power each city/state/district consumes
+
+tableau graph shows total power used by each city
