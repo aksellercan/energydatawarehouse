@@ -1,0 +1,4 @@
+"facility_type","source_name","fact_records","total_consumption_kwh","avg_daily_consumption_kwh","total_cost_eur"
+"Wind Farm","Wind",2,1566.00,783.0000000000000000,120.31
+"Hydro Plant","Hydro",2,1116.55,558.2750000000000000,75.35
+"Biomass Plant","Biomass",2,630.73,315.3650000000000000,70.70
