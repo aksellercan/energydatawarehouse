@@ -1,4 +1,4 @@
-CREATE IF EXISTS dim_time(
+CREATE TABLE dim_time (
     time_key INTEGER PRIMARY KEY,
     full_date DATE,
     day INTEGER,
@@ -7,5 +7,3 @@ CREATE IF EXISTS dim_time(
     quarter INTEGER,
     year INTEGER
 );
-
-

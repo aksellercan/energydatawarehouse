@@ -1,0 +1,18 @@
+INSERT INTO dim_location VALUES (1, 'München', 'München', 'Oberbayern');
+INSERT INTO dim_location VALUES (2, 'Erding', 'Erding', 'Oberbayern');
+INSERT INTO dim_location VALUES (3, 'Grafing bei München', 'Ebersberg', 'Oberbayern');
+INSERT INTO dim_location VALUES (4, 'Rosenheim', 'Rosenheim', 'Oberbayern');
+INSERT INTO dim_location VALUES (5, 'Landshut', 'Landshut', 'Niederbayern');
+INSERT INTO dim_location VALUES (6, 'Deggendorf', 'Deggendorf', 'Niederbayern');
+INSERT INTO dim_location VALUES (7, 'Regensburg', 'Regensburg', 'Oberpfalz');
+INSERT INTO dim_location VALUES (8, 'Neumarkt in der Oberpfalz', 'Neumarkt', 'Oberpfalz');
+INSERT INTO dim_location VALUES (9, 'Bamberg', 'Bamberg', 'Oberfranken');
+INSERT INTO dim_location VALUES (10, 'Bayreuth', 'Bayreuth', 'Oberfranken');
+INSERT INTO dim_location VALUES (11, 'Nürnberg', 'Nürnberg', 'Mittelfranken');
+INSERT INTO dim_location VALUES (12, 'Ansbach', 'Ansbach', 'Mittelfranken');
+INSERT INTO dim_location VALUES (13, 'Würzburg', 'Würzburg', 'Unterfranken');
+INSERT INTO dim_location VALUES (14, 'Aschaffenburg', 'Aschaffenburg', 'Unterfranken');
+INSERT INTO dim_location VALUES (15, 'Augsburg', 'Augsburg', 'Schwaben');
+INSERT INTO dim_location VALUES (16, 'Kempten (Allgäu)', 'Kempten (Allgäu)', 'Schwaben');
+INSERT INTO dim_location VALUES (17, 'Memmingen', 'Memmingen', 'Schwaben');
+INSERT INTO dim_location VALUES (18, 'Donauwörth', 'Donau-Ries', 'Schwaben');

@@ -1,5 +1,0 @@
-CREATE TABLE dim_energy_source(
-    energy_source_key PRIMARY INTEGER,
-    source_name VARCHAR(64),
-    energy_category VARCHAR(32)
-);

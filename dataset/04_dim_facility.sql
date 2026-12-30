@@ -1,0 +1,18 @@
+INSERT INTO dim_facility VALUES (1, 'Solarpark Erding', 'Solar Park', 2, 1);
+INSERT INTO dim_facility VALUES (2, 'Solarpark Regensburg', 'Solar Park', 7, 1);
+INSERT INTO dim_facility VALUES (3, 'Solarpark Würzburg', 'Solar Park', 13, 1);
+INSERT INTO dim_facility VALUES (4, 'Solarpark Memmingen', 'Solar Park', 17, 1);
+INSERT INTO dim_facility VALUES (5, 'Windpark Oberpfalz', 'Wind Farm', 8, 2);
+INSERT INTO dim_facility VALUES (6, 'Windpark Oberfranken', 'Wind Farm', 10, 2);
+INSERT INTO dim_facility VALUES (7, 'Windpark Schwaben', 'Wind Farm', 18, 2);
+INSERT INTO dim_facility VALUES (8, 'Windpark Ansbach', 'Wind Farm', 12, 2);
+INSERT INTO dim_facility VALUES (9, 'Wasserkraftwerk Rosenheim', 'Hydro Plant', 4, 3);
+INSERT INTO dim_facility VALUES (10, 'Wasserkraftwerk Donauwörth', 'Hydro Plant', 18, 3);
+INSERT INTO dim_facility VALUES (11, 'Biogasanlage Allgäu', 'Biomass Plant', 16, 4);
+INSERT INTO dim_facility VALUES (12, 'Biogasanlage Niederbayern', 'Biomass Plant', 6, 4);
+INSERT INTO dim_facility VALUES (13, 'Biogasanlage Ebersberg', 'Biomass Plant', 3, 4);
+INSERT INTO dim_facility VALUES (14, 'Heizkraftwerk München', 'District Heating Plant', 1, 6);
+INSERT INTO dim_facility VALUES (15, 'Fernwärme Bamberg', 'District Heating Plant', 9, 6);
+INSERT INTO dim_facility VALUES (16, 'Fernwärme Bayreuth', 'District Heating Plant', 10, 6);
+INSERT INTO dim_facility VALUES (17, 'Gaskraftwerk Nürnberg', 'Gas Plant', 11, 5);
+INSERT INTO dim_facility VALUES (18, 'Gaskraftwerk Augsburg', 'Gas Plant', 15, 5);

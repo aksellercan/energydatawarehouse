@@ -1,6 +1,0 @@
-CREATE TABLE dim_facility(
-    facility_key INTEGER PRIMARY,
-    facility_name VARCHAR(256),
-    facility_type VARCHAR(64),
-    location_key INTEGER -- foreign key to location dimension
-);
